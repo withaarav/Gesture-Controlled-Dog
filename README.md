@@ -22,3 +22,5 @@ Future Improvements:
 * Improving detection accuracy under varying lighting conditions
 * Expanding gesture vocabulary and adding adaptive controls
 * Incorporating machine learning for more robust recognition
+
+To run, save the file and load it in the provided link.
