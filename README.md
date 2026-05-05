@@ -23,4 +23,9 @@ Future Improvements:
 * Expanding gesture vocabulary and adding adaptive controls
 * Incorporating machine learning for more robust recognition
 
-To run, save the file and load it in the provided link.
+Running the file:
+
+Go to: https://playground.raise.mit.edu/create/
+
+Load the file from the repository
+
