@@ -1,31 +1,65 @@
-This project is an interactive system that allows users to control a virtual dog using real-time hand gestures. It explores intuitive human-computer interaction by mapping physical gestures to in-game actions.  The system detects and interprets hand movements through a vision-based pipeline and translates them into commands that control the behavior of the dog in the game environment.  
+# 🐶 Gesture Controlled Dog
 
-Key Features:  
-* Real-time hand gesture recognition
-* Gesture-to-action mapping for interactive control
-* Responsive game environment with visual feedback
-* Modular logic for extending gesture sets and behaviors
+> Control a virtual dog using nothing but your hands — no keyboard, no mouse.
 
-How It Works: 
-   
-Hand gestures are captured through a camera input and processed to identify specific patterns. 
-These gestures are then mapped to predefined actions such as movement, jumping, or interaction within the game.  
-   
-Challenges & Learnings:  
-* Handling inconsistencies in gesture detection
-*  Managing latency in real-time interaction
-* Designing reliable mappings between gestures and actions
-* Understanding the fundamentals of gesture-based interfaces
+Built as an exploration of gesture-based human-computer interaction, this project maps real-time hand movements to in-game actions, letting you command a virtual dog through a vision pipeline.
 
-Future Improvements:  
-* Transitioning the system to Python using tools like OpenCV or MediaPipe
-* Improving detection accuracy under varying lighting conditions
-* Expanding gesture vocabulary and adding adaptive controls
-* Incorporating machine learning for more robust recognition
+---
 
-Running the file:
+## 🎯 What It Does
 
-Go to: https://playground.raise.mit.edu/create/
+You move your hand → the dog responds. No clicks, no typing — just gestures.
 
-Load the file from the repository
+The system captures hand input through a camera feed, identifies specific gesture patterns, and translates them into commands like movement, jumping, and interaction within the game environment.
 
+---
+
+## ✨ Features
+
+- 🖐 Real-time hand gesture recognition
+- 🎮 Gesture-to-action mapping (movement, jump, interact)
+- 🔁 Responsive game loop with visual feedback
+- 🧩 Modular gesture logic — easy to extend with new commands
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Tool |
+|---|---|
+| Game environment | Scratch (MIT RAISE Playground) |
+| Gesture pipeline | Camera input → pattern recognition |
+| Future upgrade | Python + OpenCV + MediaPipe |
+
+---
+
+## 🚀 How to Run
+
+1. Download `DOGGY.sb3` from this repo
+2. Go to [playground.raise.mit.edu/create](https://playground.raise.mit.edu/create/)
+3. Load the `.sb3` file
+4. Allow camera access and start playing
+
+---
+
+## 🧠 What I Learned
+
+- Handling inconsistencies in gesture detection under different lighting
+- Managing latency in real-time input processing
+- Designing clean mappings between physical gestures and digital actions
+- The fundamentals of building gesture-based interfaces
+
+---
+
+## 🔮 What's Next
+
+- [ ] Rebuild in Python with OpenCV and MediaPipe for better accuracy
+- [ ] Improve detection under low-light and varied backgrounds
+- [ ] Expand gesture vocabulary (sit, fetch, spin)
+- [ ] Add machine learning for adaptive gesture recognition
+
+---
+
+## 📬 Contact
+
+Made by [Aarav Porwal](https://github.com/withaarav) · with.aarav@gmail.com
